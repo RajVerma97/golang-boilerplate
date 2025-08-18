@@ -7,6 +7,5 @@ import (
 
 func main() {
 	app := bootstrap.NewApp()
-	env := app.Env
-	fmt.Printf("%+v\n", env)
+	fmt.Printf("%+v\n", app.Config)
 }

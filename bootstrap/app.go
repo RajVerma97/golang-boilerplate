@@ -1,11 +1,13 @@
 package bootstrap
 
+import "golang-boilerplate/internal/config"
+
 type App struct {
-	Env *Env
+	Config *config.Config
 }
 
 func NewApp() *App {
 	app := &App{}
-	app.Env = NewEnv()
+	app.Config = config.LoadConfig()
 	return app
 }
